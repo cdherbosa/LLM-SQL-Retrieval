@@ -4,7 +4,7 @@ from sql_calls import *
 from utils.rag_utils import sql_rag_call
 
 # --- User Input ---
-user_question = "What is the hourly rate of the paintor?"
+user_question = "What is the hourly rate of the painter?"
 
 # --- Load SQL Database ---
 db_path = "sql/cost-database.db"
